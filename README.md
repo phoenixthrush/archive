@@ -11,6 +11,6 @@ I started PhoenixHub in July 2020 as a page for links I wanted to keep handy. Ov
 | [First Spectral homepage at the site root](spectral/first/) | 29 November 2021 | [`48a804e`](https://github.com/phoenixthrush/phoenixthrush.github.io/commit/48a804eab7d2a0bf8a09dfcf3de4686f5c90b63e) |
 | [Last Spectral homepage before the rewrite on `dev`](spectral/last/) | 6 April 2024 | [`5109878`](https://github.com/phoenixthrush/phoenixthrush.github.io/commit/51098785c478b20fdcef06455affbc821188e6cd) |
 | [First revision of the 2024 rewrite](homepage/first/) | 10 May 2024 | [`a028680`](https://github.com/phoenixthrush/phoenixthrush.github.io/commit/a0286801790ebbaf71a52843cb414f7dd09f0017) |
-| [11 May 2024 homepage](homepage/2024-05-11/) | 11 May 2024 | [`368ade3`](https://github.com/phoenixthrush/phoenixthrush.github.io/commit/368ade3d2554be22acbad238cbe5da9e2d2df484) |
+| [11 May 2024 homepage](homepage/last/) | 11 May 2024 | [`368ade3`](https://github.com/phoenixthrush/phoenixthrush.github.io/commit/368ade3d2554be22acbad238cbe5da9e2d2df484) |
 
 Each snapshot folder contains the browsable site and a `screenshot.png` captured from that version. The dates refer to Git commits. Downloads, discontinued embeds, and links with missing targets are disabled in the previews.
