@@ -1,14 +1,13 @@
-## Backup of my first and last phoenixhub chess versions
+# The first PhoenixHub site
 
-#### [index.html](https://github.com/Phoenixthrush/phoenixthrush.github.io/tree/c3e6ce51127bb317c05d35f9e1d3f8ec3f2391bd) (first uploaded version with a chess style on github) - created on 2020-07-04T16:38:35Z
+[Open the first page](first/) from 4 July 2020. It was a single HTML file with a clock and a few groups of links. Its first commit was `c3e6ce5`.
 
-![Preview](https://phoenixthrush.com/archive/first-phoenixhub-version/index.png)
+![The first PhoenixHub page](index.png)
 
-#### [index-v2.html](https://github.com/Phoenixthrush/phoenixthrush.github.io/tree/dc66eb7af956c686d7f8537a2507b8357af2f430) (last uploaded version with a chess style on github) - created on 2021-02-14T19:04:02Z
+[Open the last checkerboard homepage](last/) from 19 February 2021. This is `2a77697`, the commit right before the Linktree layout took over.
 
-![Preview](https://phoenixthrush.com/archive/first-phoenixhub-version/index-v2.png)
+![The checkerboard homepage](index-v2.png)
 
-### Important
+The older exports are in the commit-named directories. The browser versions above use the assets and pages needed to show each site.
 
-The "phoenixthrush.github.io-dc66eb7af956c686d7f8537a2507b8357af2f430" directory doesn't contain the original "linux" + "repo" directory!
-If you still want to visit that folders click [here](https://github.com/Phoenixthrush/phoenixthrush.github.io/tree/dc66eb7af956c686d7f8537a2507b8357af2f430)!
+[Back to the archive](../)

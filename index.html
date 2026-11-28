@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Open historical versions of PhoenixHub and see how the site changed.">
+  <title>PhoenixHub archive</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      font-family: system-ui, sans-serif;
+      line-height: 1.6;
+    }
+
+    body { margin: 0; }
+    main { max-width: 64rem; margin: auto; padding: 2.5rem 1.25rem; }
+    h1, h2, h3 { line-height: 1.2; }
+    h1 { font-size: clamp(2rem, 5vw, 3.5rem); margin-top: 0; }
+    h2 { margin-top: 2.75rem; }
+    h3 { margin-bottom: .4rem; }
+    p { max-width: 65ch; }
+    a { text-underline-offset: .18em; }
+    .versions { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 22rem), 1fr)); gap: 1.25rem; }
+    figure + .versions { margin-top: 1.25rem; }
+    article { padding: 1rem; border: 1px solid GrayText; border-radius: .5rem; }
+    article h3 { margin-top: 0; }
+    article p { margin: .4rem 0; }
+    figure { margin: 1rem 0 0; }
+    img { display: block; width: 100%; height: auto; border-radius: .25rem; }
+    figcaption { margin-top: .35rem; font-size: .9rem; }
+    footer { margin-top: 3rem; }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>PhoenixHub archive</h1>
+      <p>I started PhoenixHub as a list of links in July 2020. It grew into a link page with its own layout and then into a personal site. You can open the different versions below.</p>
+      <p>The dates come from Git. The pages use archived assets where available. Old downloads, embeds, and links with missing targets are disabled.</p>
+    </header>
+
+    <section id="checkerboard">
+      <h2>The first site</h2>
+      <p>The earliest page had a black background, a clock, and a list of links. By February 2021, I'd added a checkerboard layout and separate pages for games and other things I was trying out.</p>
+      <div class="versions">
+        <article>
+          <h3><a href="first-phoenixhub-version/first/">Open the first page</a></h3>
+          <p><time datetime="2020-07-04">4 July 2020</time> · <a href="https://github.com/phoenixthrush/phoenixthrush.github.io/commit/c3e6ce51127bb317c05d35f9e1d3f8ec3f2391bd"><code>c3e6ce5</code></a></p>
+          <figure>
+            <img src="first-phoenixhub-version/index.png" width="1440" height="1000" alt="The original black page with a clock and groups of colored links">
+          </figure>
+        </article>
+        <article>
+          <h3><a href="first-phoenixhub-version/last/">Open the last checkerboard homepage</a></h3>
+          <p><time datetime="2021-02-19">19 February 2021</time> · <a href="https://github.com/phoenixthrush/phoenixthrush.github.io/commit/2a77697640e5d2d36716d730fda8821d967529f4"><code>2a77697</code></a></p>
+          <figure>
+            <img src="first-phoenixhub-version/index-v2.png" width="1440" height="1000" alt="The checkerboard homepage with its navigation and link lists">
+          </figure>
+        </article>
+      </div>
+    </section>
+
+    <section id="linktree">
+      <h2>The Linktree layout</h2>
+      <p>I tried Linktree and then built <a href="first-phoenixhub-version/last/trinklee.html">a test page</a> with a profile picture and a column of links. That layout became the homepage on 19 February. By November, it also had navigation for the anime pages, games, and a wiki.</p>
+      <figure>
+        <img src="images/linktree.png" width="2560" height="1440" alt="The original Linktree profile page" loading="lazy" style="max-width: 28rem">
+        <figcaption>The profile I made on Linktree.</figcaption>
+      </figure>
+      <div class="versions">
+        <article>
+          <h3><a href="second-phoenixhub-version/first/">Open the first link page</a></h3>
+          <p><time datetime="2021-02-19">19 February 2021</time> · <a href="https://github.com/phoenixthrush/phoenixthrush.github.io/commit/6d578a25348a628adfc7ac1a7aaeed8a75c2533d"><code>6d578a2</code></a></p>
+          <figure>
+            <img src="second-phoenixhub-version/index.png" width="1440" height="1000" alt="A small profile picture above a column of plain link buttons" loading="lazy">
+          </figure>
+        </article>
+        <article>
+          <h3><a href="second-phoenixhub-version/last/">Open the last link page before the redirect</a></h3>
+          <p><time datetime="2021-11-28">28 November 2021</time> · <a href="https://github.com/phoenixthrush/phoenixthrush.github.io/commit/9ce590d3f6a2e933616e1bd918db16577630b5e1"><code>9ce590d</code></a></p>
+          <figure>
+            <img src="second-phoenixhub-version/index-v2.png" width="1440" height="1000" alt="The later link page with a dark theme and a longer list of sections" loading="lazy">
+          </figure>
+        </article>
+      </div>
+    </section>
+
+    <section id="spectral">
+      <h2>The Spectral homepage</h2>
+      <p>I used <a href="https://html5up.net/spectral">Spectral by HTML5 UP</a> for the next site. The first revision at the site root still had template text. Later versions had an introduction and sections about my projects.</p>
+      <div class="versions">
+        <article>
+          <h3><a href="spectral/first/">Open the first Spectral homepage</a></h3>
+          <p><time datetime="2021-11-29">29 November 2021</time> · <a href="https://github.com/phoenixthrush/phoenixthrush.github.io/commit/48a804eab7d2a0bf8a09dfcf3de4686f5c90b63e"><code>48a804e</code></a></p>
+          <figure>
+            <img src="images/phoenixthrush%27s_website-v1.png" width="1440" height="1000" alt="The first Spectral homepage, with the mountain background and a link to GitHub" loading="lazy">
+          </figure>
+        </article>
+        <article>
+          <h3><a href="spectral/last/">Open the last Spectral homepage before the rewrite</a></h3>
+          <p><time datetime="2024-04-06">6 April 2024</time> · <a href="https://github.com/phoenixthrush/phoenixthrush.github.io/commit/51098785c478b20fdcef06455affbc821188e6cd"><code>5109878</code></a></p>
+          <figure>
+            <img src="spectral/last.png" width="1440" height="1000" alt="The last Spectral homepage, with its revised introduction" loading="lazy">
+          </figure>
+        </article>
+      </div>
+    </section>
+
+    <section id="homepage">
+      <h2>The 2024 rewrite</h2>
+      <p>In May 2024 I switched to a simpler homepage with a full-screen background. The two versions below show how the menu and title changed in the first two days. The <a href="https://www.phoenixthrush.com/">current homepage</a> is still online separately.</p>
+      <div class="versions">
+        <article>
+          <h3><a href="homepage/first/">Open the first revision of the rewrite</a></h3>
+          <p><time datetime="2024-05-10">10 May 2024</time> · <a href="https://github.com/phoenixthrush/phoenixthrush.github.io/commit/a0286801790ebbaf71a52843cb414f7dd09f0017"><code>a028680</code></a></p>
+          <figure>
+            <img src="homepage/first.png" width="1440" height="1000" alt="The first May 2024 revision with a full-screen background and a navigation menu" loading="lazy">
+          </figure>
+        </article>
+        <article>
+          <h3><a href="homepage/2024-05-11/">Open the 11 May revision</a></h3>
+          <p><time datetime="2024-05-11">11 May 2024</time> · <a href="https://github.com/phoenixthrush/phoenixthrush.github.io/commit/368ade3d2554be22acbad238cbe5da9e2d2df484"><code>368ade3</code></a></p>
+          <figure>
+            <img src="2024-05-11.png" width="1440" height="1000" alt="The May 2024 homepage with a full-screen background and a centered name" loading="lazy">
+          </figure>
+        </article>
+      </div>
+    </section>
+
+    <footer>
+      <p><a href="https://www.phoenixthrush.com/blog/pages/History-of-PhoenixHub">How I built PhoenixHub</a> · <a href="https://github.com/phoenixthrush/archive">Archive on GitHub</a></p>
+    </footer>
+  </main>
+</body>
+</html>
